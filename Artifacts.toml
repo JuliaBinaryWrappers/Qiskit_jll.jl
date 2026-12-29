@@ -1,52 +1,52 @@
 [[Qiskit]]
 arch = "aarch64"
-git-tree-sha1 = "eee248dd93fc01be9ef9e9dc08aeef2b67a9b03d"
+git-tree-sha1 = "2a9c37c147e808d5795b6194ae13f2b65cbccca9"
 os = "macos"
 
     [[Qiskit.download]]
-    sha256 = "5ba2faebeb5238108f0856f0d7ee259532ae85e230a416810cffca6e86b8ec31"
-    url = "https://github.com/JuliaBinaryWrappers/Qiskit_jll.jl/releases/download/Qiskit-v2.6.2+0/Qiskit.v2.6.2.aarch64-apple-darwin.tar.gz"
+    sha256 = "0d99cefb213f17f3ee7196f1bee23620958cc440ffcba07aea3b5f0ac85be9ed"
+    url = "https://github.com/JuliaBinaryWrappers/Qiskit_jll.jl/releases/download/Qiskit-v2.6.3+0/Qiskit.v2.6.3.aarch64-apple-darwin.tar.gz"
 [[Qiskit]]
 arch = "aarch64"
-git-tree-sha1 = "b1851cb69537d9ebbc45dc17fe6ee30a15e7aa4b"
+git-tree-sha1 = "2814e2291c53c51031004adff4f0b8c53818d47c"
 libc = "glibc"
 os = "linux"
 
     [[Qiskit.download]]
-    sha256 = "c7b520e2562360157bd715d7b5d865d19f6c492e0bc8e414a6ff37cca085d69d"
-    url = "https://github.com/JuliaBinaryWrappers/Qiskit_jll.jl/releases/download/Qiskit-v2.6.2+0/Qiskit.v2.6.2.aarch64-linux-gnu.tar.gz"
+    sha256 = "9608a921f220e84968ab6a1ffeb5278e086511fbb2ebf986cd7fd97f34a5f848"
+    url = "https://github.com/JuliaBinaryWrappers/Qiskit_jll.jl/releases/download/Qiskit-v2.6.3+0/Qiskit.v2.6.3.aarch64-linux-gnu.tar.gz"
 [[Qiskit]]
 arch = "aarch64"
-git-tree-sha1 = "135a9388245077567cad3fb98730e24c1d42ef3c"
+git-tree-sha1 = "68ed07eafe60cc385a9d94f9fd0705a2d7a1367e"
 libc = "musl"
 os = "linux"
 
     [[Qiskit.download]]
-    sha256 = "eb07b5cf593148da89037e4d48b81b146dead4fafe7aff9ae13f0c2e691b3bd3"
-    url = "https://github.com/JuliaBinaryWrappers/Qiskit_jll.jl/releases/download/Qiskit-v2.6.2+0/Qiskit.v2.6.2.aarch64-linux-musl.tar.gz"
+    sha256 = "96c6e3c00b2495a6d75780ed9f44c339694597705e90fbf6bb2d3ca1156f1a1c"
+    url = "https://github.com/JuliaBinaryWrappers/Qiskit_jll.jl/releases/download/Qiskit-v2.6.3+0/Qiskit.v2.6.3.aarch64-linux-musl.tar.gz"
 [[Qiskit]]
 arch = "x86_64"
-git-tree-sha1 = "5c9d1876a7fcf78dc3b39a6087383abe5826a4c1"
+git-tree-sha1 = "d831a09defb69694c276e4d9ec9d3d226ba4e9ec"
 os = "macos"
 
     [[Qiskit.download]]
-    sha256 = "b6e6b139f03a082a2efe6e969204a772b3c63f8967e2b257b4259b3462c2a81a"
-    url = "https://github.com/JuliaBinaryWrappers/Qiskit_jll.jl/releases/download/Qiskit-v2.6.2+0/Qiskit.v2.6.2.x86_64-apple-darwin.tar.gz"
+    sha256 = "36fcb8cdfbd00811f5e0de9299695cc3d947671cf66d83b75818170caa417cc2"
+    url = "https://github.com/JuliaBinaryWrappers/Qiskit_jll.jl/releases/download/Qiskit-v2.6.3+0/Qiskit.v2.6.3.x86_64-apple-darwin.tar.gz"
 [[Qiskit]]
 arch = "x86_64"
-git-tree-sha1 = "205e4a021d52d1ed374871b67fbc47d9455179e9"
+git-tree-sha1 = "25af47f01753e647ea6bc1b40c08c171b12b7de5"
 libc = "glibc"
 os = "linux"
 
     [[Qiskit.download]]
-    sha256 = "2dba2b9cee02ac917c28e4a4ae8c7e4d3524ec6bcec0902ec0c04f13639930d2"
-    url = "https://github.com/JuliaBinaryWrappers/Qiskit_jll.jl/releases/download/Qiskit-v2.6.2+0/Qiskit.v2.6.2.x86_64-linux-gnu.tar.gz"
+    sha256 = "fdf86ecc7dd5c580a2115c593230b56909f2e6c04234b7bb94ae18948cfc1c5a"
+    url = "https://github.com/JuliaBinaryWrappers/Qiskit_jll.jl/releases/download/Qiskit-v2.6.3+0/Qiskit.v2.6.3.x86_64-linux-gnu.tar.gz"
 [[Qiskit]]
 arch = "x86_64"
-git-tree-sha1 = "add2e2d672c776e1df9e5dc18d1d216800e6241d"
+git-tree-sha1 = "6b06d18ac1bc35c2d5f9695233628b95c9a546f3"
 libc = "musl"
 os = "linux"
 
     [[Qiskit.download]]
-    sha256 = "1368df934c44e5a97dbfef4aa06d8f3120d4f589adf45d40f31172d9a109c991"
-    url = "https://github.com/JuliaBinaryWrappers/Qiskit_jll.jl/releases/download/Qiskit-v2.6.2+0/Qiskit.v2.6.2.x86_64-linux-musl.tar.gz"
+    sha256 = "1d0da1d0cac8a000ecd3465511329d0976f935a979f0a5041396ff82be477a4b"
+    url = "https://github.com/JuliaBinaryWrappers/Qiskit_jll.jl/releases/download/Qiskit-v2.6.3+0/Qiskit.v2.6.3.x86_64-linux-musl.tar.gz"
